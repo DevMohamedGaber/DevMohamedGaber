@@ -1,55 +1,34 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&duration=3000&pause=1000&color=F7F7F7&center=true&vCenter=true&width=1200&lines=Hello+there+%F0%9F%91%8B%2C+I'm+Mohamed)](https://git.io/typing-svg)
-<h1 align="center"> Software Engineer </h1>
-<h2 align="center"><b> Full-stack .NET developer & Unity game developer </b></h2>
+# Hi, I’m Mohamed Gaber
 
-###
+**Software Engineer**
 
-<h3 align="left">🛠 Language and tools</h3>
+I build full-stack .NET applications and develop games with C# and Unity.
 
-###
+[Connect on LinkedIn](https://www.linkedin.com/in/mohamed-gaber-2650ba131/) · [Browse my repositories](https://github.com/DevMohamedGaber?tab=repositories)
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-</div>
+## Featured projects
 
-###
+### Faint Omens
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=DevMohamedGaber&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+A Unity game with separate C# repositories for the client and game server.
 
-###
+[Game client](https://github.com/DevMohamedGaber/FaintOmens-Client) · [Game server](https://github.com/DevMohamedGaber/FaintOmens-Server)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/mohamed-gaber-2650ba131/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
- 
-</div>
+### General Purpose Sales App
 
-###
+A desktop sales application built with Vue and Electron, with a separate C# backend.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DevMohamedGaber&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=DevMohamedGaber&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+[Desktop client](https://github.com/DevMohamedGaber/GeneralPurposeSalesAppDesktop) · [Backend](https://github.com/DevMohamedGaber/GeneralPurposeSales-Endpoint)
 
-###
+### Industrial Technical Institute of Alexandria
+
+A Vue front end for the institute’s website.
+
+[Website source](https://github.com/DevMohamedGaber/T_Alex_Website)
+
+## Tech stack
+
+- **Backend** · C#, .NET, Redis
+- **Web** · JavaScript, TypeScript, Vue, AngularJS, HTML, CSS
+- **Game development** · Unity, C#
+- **Desktop** · Electron, Vue
